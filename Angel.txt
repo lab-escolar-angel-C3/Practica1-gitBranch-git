@@ -1,2 +1,3 @@
 Nombre: Angel Jesus Romero Perez
 edad: 19
+carrera: ird
